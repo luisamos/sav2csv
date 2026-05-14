@@ -1,0 +1,4 @@
+*.sav
+*csv
+venv/
+__pycache__/

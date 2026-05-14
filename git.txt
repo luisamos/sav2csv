@@ -1,0 +1,9 @@
+#
+# REPORTE: INVERSIÓN PÚBLICA, CENSO DE POBLACIÓN Y VIVIENDA, CEM Y RENADESPPLE.
+#
+git init
+git add .
+git commit -m "v.1.0 | 14/05/2026 18:27
+git branch -M main
+git remote add origin https://github.com/luisamos/sav2csv.git
+git push -u origin main
